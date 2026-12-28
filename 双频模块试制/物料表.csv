@@ -1,0 +1,7 @@
+﻿位号,立创编号,型号,参数,装配,X (mm),Y (mm),底层角度,立创商城
+U1,自备,5577-8x5-TRIAL,5577 125kHz,MANUAL FIT,50.8,15.05,90,
+C1,C162249,GRM1885C1H822JA01D,8.2nF,SMT,50.8,9.5,0,https://www.lcsc.com/product-detail/C162249.html
+C2,C27675,CL10C221JB8NNNC,220pF,DNP,50.8,7.5,0,https://www.lcsc.com/product-detail/C27675.html
+U2,自备,M1-8x5-TRIAL,M1 13.56MHz,MANUAL FIT,19.875,15.05,90,
+C3,C1663,CL10C330JB8NNNC,33pF,DNP,19.875,9.5,0,https://www.lcsc.com/product-detail/C1663.html
+C4,C307509,CL10C4R7BB8NNNC,4.7pF,DNP,19.875,7.5,0,https://www.lcsc.com/product-detail/C307509.html
